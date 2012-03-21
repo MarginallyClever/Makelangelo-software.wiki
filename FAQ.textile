@@ -30,7 +30,7 @@ should be reversed like this:
 #define M2_PIN          (1)
 
 h3. I run "G00 Y5;" and the plotter moves downward.
-h3. I run "DEMO;" and my picture is small on top, big on the bottom.
+I run "DEMO;" and my picture is small on top, big on the bottom.
 
 Your motors are turning the wrong way or your bobbins are wound in reverse.
 

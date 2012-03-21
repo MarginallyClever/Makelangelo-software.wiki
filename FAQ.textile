@@ -17,36 +17,38 @@ h3. My steppers make a grinding sound and/or don't move right.
 a) There is one or more loose or incorrect connection(s) between the Adafruit shield and the steppers.  Screw terminals and Molex connectors are often the culprit.
 b) Crimping wires together is not as good as soldering.
 
-h3. I run "demo" and my picture is small on top, big on the bottom.
-
-Your motors are turning the wrong way and your picture is upside down.
-
-#define REEL_IN         FORWARD
-#define REEL_OUT        BACKWARD
-
-should be reversed
-
-#define REEL_IN         BACKWARD
-#define REEL_OUT        FORWARD
-
-like so.
-
-h3. I run "demo" and my pictures are tall & thin / short & fat
-
-LIMYMIN is not quite right.  Remeasure distance PO.
-
-h3. I run "demo" and my pictures are skewed to one side.
-
-The pen must start at O.  Even a little to one side and the simulation will not match reality.
-
-h3. I tried "line x5" and the plotter moved to the left.
+h3. I tried "GOO X5;" and the plotter moved to the left.
 
 Motor 1 is wired to M3M4 and motor 2 is wired to M1M2.  They're backwards.
+
+#define M1_PIN          (1)
+#define M2_PIN          (2)
+
+should be reversed like this:
 
 #define M1_PIN          (2)
 #define M2_PIN          (1)
 
-should be reversed.
+h3. I run "G00 Y5;" and the plotter moves downward.
+h3. I run "DEMO;" and my picture is small on top, big on the bottom.
+
+Your motors are turning the wrong way or your bobbins are wound in reverse.
+
+#define REEL_IN         FORWARD
+#define REEL_OUT        BACKWARD
+
+should be reversed like this:
+
+#define REEL_IN         BACKWARD
+#define REEL_OUT        FORWARD
+
+h3. I run "DEMO;" and my pictures are tall & thin / short & fat
+
+LIMYMIN is not quite right.  Remeasure distance PO.
+
+h3. I run "DEMO;" and my pictures are skewed to one side.
+
+The pen must start at O.  Even a little to one side and the simulation will not match reality.
 
 h3. Where can I find more info about DrawBot?
 

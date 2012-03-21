@@ -1,0 +1,3 @@
+* A way to raise & lower the pen
+* better interpolation between line segments (don't slow down if you don't need to)
+* speed control on the etch-a-sketch driving

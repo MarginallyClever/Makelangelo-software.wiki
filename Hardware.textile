@@ -1,5 +1,3 @@
-# The hardware
-
 * One Arduino Duemilanova 328 or better ($30)
 * One USB cable to connect the Arduino to your PC ($1)
 * One Adafruit stepper motor shield ($20)

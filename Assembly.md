@@ -9,18 +9,19 @@ Picture the L(left) stepper and the R(right) stepper are at the ends of a line L
 6. Plug your Arduino to the PC with the USB cable.
 7. Plug in your Adafruit 12v power supply.
 8. Download and install [Arduino software](http://arduino.cc/hu/Main/Software) and the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  The library goes in Arduino/libraries/AFMotor/
-16. Measure the distance (cm) R-L.  This will be the X_SEPARATION value at the top of the arduino_code.ino file.
-17. Measure the distance (cm) P-O.  This will be the LIMYMAX value.
-9. Measure the distance (cm) LIMYMAX-H.  This will be the LIMYMIN value.
-9. Use the Arduino programming environment to update your configuration.  Search for and change the value for X_SEPARATION, LIMYMIN, and LIMYMAX.  All measurements are in centimeters (cm).
-10. In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
-11. In Arduino select Tools->Port and choose the port your Arduino is connected to.  Don't worry about picking the wrong one - if that happens the next step will not work.
-12. Upload your Arduino code.  If you get a compile error, AFMotor is probably in the wrong place.
-13. Attach the string to the bobbins.
-14. Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
-15. Center the plotter: gently turn the bobbins until the plotter is halfway between the steppers and halfway between the top and bottom of the area you will draw in.  I recommend you only do this with the power off.  Later versions will be self-centering.
-12. Use loadSpool() in setup() to wind 5m of thread onto your bobbin.  You can alter this to load more or less depending on your needs.  (I know this step sucks, I am working on improving it)
-13. Upload your changes to the Mega.  Open the Arduino Serial Interface.  You should see "== HELLO WORLD ==" followed by the limits, the feed rate, and the acceleration.  If you are running without SMALL_FOOTPRINT defined, you should also see the help instructions.
-14. Start sending g-code commands.  Remember +X is right and +Y is up.
-15. Check that your machine is calibrated.
-15. Try the GUI to draw large pictures or run it etch-a-sketch style.
+9. Measure the distance (cm) R-L.  This will be the X_SEPARATION value at the top of the arduino_code.ino file.
+10. Measure the distance (cm) P-O.  This will be the LIMYMAX value.
+11. Measure the distance (cm) LIMYMAX-H.  This will be the LIMYMIN value.
+23. Use the Arduino programming environment to update your configuration.  Search for and change the value for X_SEPARATION, LIMYMIN, and LIMYMAX.  All measurements are in centimeters (cm).
+14. In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
+15. In Arduino select Tools->Port and choose the port your Arduino is connected to.  Don't worry about picking the wrong one - if that happens the next step will not work.
+15. Upload your Arduino code.  If you get a compile error, AFMotor is probably in the wrong place.
+16. Attach the string to the bobbins.
+17. Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
+18. Center the plotter: gently turn the bobbins until the plotter is halfway between the steppers and halfway between the top and bottom of the area you will draw in.  I recommend you only do this with the power off.  Later versions will be self-centering.
+19. Use loadSpool() in setup() to wind 5m of thread onto your bobbin.  You can alter this to load more or less depending on your needs.  (I know this step sucks, I am working on improving it)
+20. Upload your changes to the Mega.  Open the Arduino Serial Interface.  You should see "== HELLO WORLD ==" followed by the limits, the feed rate, and the acceleration.  If you are running without SMALL_FOOTPRINT defined, you should also see the help instructions.
+21. Open the serial communication window in Arduino.  Change the Baud rate to 57600.  Text should appear on screen.
+22. Start sending g-code commands.  Remember +X is right and +Y is up.
+23. Check that your machine is calibrated.
+24. Try the GUI to draw large pictures or run it etch-a-sketch style.

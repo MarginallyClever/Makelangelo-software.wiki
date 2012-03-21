@@ -4,6 +4,6 @@ Welcome to the DrawBot wiki!
 
 [FAQ](wiki/FAQ)
 
-[Programming G-code](wiki/g-code)
+[Programming G-code](http://www.marginallyclever.com/2012/03/drawbot-g-code-tutorial/)
 
 [Gallery](wiki/Gallery)

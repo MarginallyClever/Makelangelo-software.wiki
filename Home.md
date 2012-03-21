@@ -1,5 +1,7 @@
 Welcome to the DrawBot wiki!
 
+[Parts you will need](wiki/Hardware)
+
 [Assembly](wiki/Assembly)
 
 [FAQ](wiki/FAQ)

@@ -11,7 +11,7 @@ You will also need to add the -d32 switch to your java terminal commands to forc
 
 h3. My code won't upload.
 
-Assuming you don't have a programming error, check that Tools->Board = Arduino Mega 2560 or Mega ADK and that Tools->Serial Port is on the correct Serial port.
+Assuming you don't have a programming error, check that Tools->Board = [your brand of board] and that Tools->Serial Port is on the correct Serial port.
 
 h3. I open the serial interface but there's only garbled text.
 

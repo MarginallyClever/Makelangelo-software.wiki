@@ -6,7 +6,7 @@ The only known error is when AFMotor library is installed in the wrong location.
 
 h3. My code won't compile on my Mac.
 
-You need to install the rxtx Serial library in your /Library/Java/Extensions folder.  Download here: http://jlog.org/rxtx-mac.html
+You need to install the rxtx Serial library in your /Library/Java/Extensions folder.  "Download here.":http://jlog.org/rxtx-mac.html
 You will also need to add the -d32 switch to your java terminal commands to force java to run in 32bit mode, since the rxtx Serial drive is 32 bit. 
 
 h3. My code won't upload.

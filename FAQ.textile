@@ -3,6 +3,10 @@ h1. FAQ
 h3. My code won't compile.
 
 The only known error is when AFMotor library is installed in the wrong location.  Consult the Adafruit website for more details.
+
+h3. My code won't compile on my Mac.
+
+You need to install the rxtx Serial library in your /Library/Java/Extensions folder.  Download here: http://jlog.org/rxtx-mac.html
  
 h3. My code won't upload.
 

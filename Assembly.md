@@ -17,4 +17,5 @@ Picture the L(left) stepper and the R(right) stepper are at the ends of a line L
 1. Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
 1. Make a small mark on the your drawing surface that will mark calibration point O.
 1. Center the plotter: gently turn the bobbins until the plotter is at O.  I recommend you only do this with the power off.
-1. double click ./java/DrawbotGUI.jar
+1. double click ./java/DrawbotGUI.jar.
+1. In Settings->Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.

@@ -4,5 +4,5 @@ Welcome to the DrawBot wiki!
 * [Assembly instructions](wiki/Assembly)
 * [FAQ](wiki/FAQ)
 * [Programming G-code](http://www.marginallyclever.com/2012/03/drawbot-g-code-tutorial/)
-* [Gallery](wiki/Gallery)
+* [Gallery](wiki/Gallery) Add your creations here.
 * [Future work](wiki/Road-Map)

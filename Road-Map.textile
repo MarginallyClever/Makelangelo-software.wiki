@@ -1,5 +1,4 @@
 * A way to raise & lower the pen
-* better interpolation between line segments (don't slow down if you don't need to)
-* speed control on the etch-a-sketch driving
-* add etch-a-sketch driving to the GUI
-* self-centering
+* Better interpolation between line segments (don't slow down if you don't need to)
+* Self-centering
+* Easier assembly

@@ -1,6 +1,8 @@
 # Assembly
 Picture the L(left) stepper and the R(right) stepper are at the ends of a line LR.  LR runs horizontally across the top of the rectangular drawing area that measures W*H.  Halfway between L & R is point P.  Halfway between P and the bottom of the drawing area is point O, which should be in the middle of the board. The computer thinks O is at (0,0), L is at (-W/2,H/2).  It thinks P is at (0,H/2).
 
+There are four major parts to assembly: The Wiring, the software, the mechanics, and the GUI.
+
 ## Wiring
 
 Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-robots/DrawBot/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
@@ -47,6 +49,8 @@ Double click ./java/DrawbotGUI.jar.
 
 In GUI Settings > Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.
 
-File > Open a file from ./gcode/ and then Draw > Start.
+File > Open a sample file from ./gcode/ or load one of your own creations.
+
+Draw > Start.
 
 If your drawing is coming out wierd, check the [FAQ](../wiki/FAQ).

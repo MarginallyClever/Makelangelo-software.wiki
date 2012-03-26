@@ -1,21 +1,52 @@
 # Assembly
 Picture the L(left) stepper and the R(right) stepper are at the ends of a line LR.  LR runs horizontally across the top of the rectangular drawing area that measures W*H.  Halfway between L & R is point P.  Halfway between P and the bottom of the drawing area is point O, which should be in the middle of the board. The computer thinks O is at (0,0), L is at (-W/2,H/2).  It thinks P is at (0,H/2).
 
-1. Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-robots/DrawBot/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
-1. Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  If your kits came from us, match the colors in the picture.  If your wire colors differ, see the FAQ.
-1. Put the bobbins on the stepper shafts.  A small piece (5cm?) of electrical tape around the stepper shafts will make a tight fit.
-1. Cut the small male end of the power supply off, strip the wires, and attach it to the Adafruit shield where it says M+/GND.  Don't get them backwards!  You can use a multimeter to double check positive goes to M+.  You can also use a female plug as in the picture above and that way you won't have to cut your power supply.
-1. Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.
-1. Plug your Arduino to the PC with the USB cable.
-1. Plug in your Adafruit 12v power supply.
-1. Download and install [Arduino software](http://arduino.cc/hu/Main/Software) and the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  The library goes in Arduino/libraries/AFMotor/
-1. In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
-1. In Arduino select Tools->Port and choose the port your Arduino is connected to.
-1. Upload your Arduino code.  If you get a compile error, AFMotor is probably in the wrong place.  If you get an upload error you probably chose the wrong port in the previous step.
-1. Attach the string to the bobbins.
-1. Use loadSpool() in setup() to wind 5m of thread onto your bobbin.  You can alter this to load more or less depending on your needs.
-1. Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
-1. Make a small mark on the your drawing surface that will mark calibration point O.
-1. Center the plotter: gently turn the bobbins until the plotter is at O.  I recommend you only do this with the power off.
-1. double click ./java/DrawbotGUI.jar.
-1. In Settings->Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.
+## Wiring
+
+Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-robots/DrawBot/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
+
+Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  If your kits came from us, match the colors in the picture.  If your wire colors differ, see the FAQ.
+
+Cut the small male end of the power supply off, strip the wires, and attach it to the Adafruit shield where it says M+/GND.  Don't get them backwards!  You can use a multimeter to double check positive goes to M+.  You can also use a female plug as in the picture above and that way you won't have to cut your power supply.
+
+Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.
+
+Plug your Arduino to the PC with the USB cable.
+
+Plug in your Adafruit 12v power supply.
+
+## Software
+
+Download and install [Arduino software](http://arduino.cc/hu/Main/Software) and the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  The library goes in Arduino/libraries/AFMotor/
+
+In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
+
+In Arduino select Tools->Port and choose the port your Arduino is connected to.
+
+Upload your Arduino code.  If you get a compile error, AFMotor is probably in the wrong place.  If you get an upload error you probably chose the wrong port in the previous step.
+
+## Mechanics
+
+Put the bobbins on the stepper shafts.  A small piece (5cm?) of electrical tape around the stepper shafts will make a tight fit.
+
+Attach the string to the bobbins.
+
+Wind thread onto your bobbins.  If you are feeling confident about changing code, use loadSpool() in setup().  By default it loads 5m onto one bobbin, and you can easily alter this to load more or less to either bobbin.
+
+Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
+
+## Calibration
+
+Make a small mark on the your drawing surface that will mark calibration point O.
+
+Center the plotter: gently turn the bobbins until the plotter is at O.  I recommend you only do this with the power off.
+
+## GUI
+
+Double click ./java/DrawbotGUI.jar.
+
+In GUI Settings > Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.
+
+File > Open a file from ./gcode/ and then Draw > Start.
+
+If your drawing is coming out wierd, check the [FAQ](../wiki/FAQ).

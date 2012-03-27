@@ -2,3 +2,6 @@
 * Better interpolation between line segments (don't slow down if you don't need to)
 * Self-centering
 * Easier assembly
+
+* Easy interpolation from vector image to Gcode [which draw will understand and execute]
+* Better UI for etch a sketch [ currently is Java base I believe which is not user friendly for beginner ]

@@ -9,7 +9,9 @@ Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-ro
 
 Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  If your kits came from us, match the colors in the picture.  If your wire colors differ, see the FAQ.
 
-Cut the small male end of the power supply off, strip the wires, and attach it to the Adafruit shield where it says M+/GND.  Don't get them backwards!  You can use a multimeter to double check positive goes to M+.  You can also use a female plug as in the picture above and that way you won't have to cut your power supply.
+If you only have the power supply, cut the male end off, strip a few mm of the wires, and attach it to the Adafruit shield where it says M+/GND.  You can also use a female plug (as in the picture above) to avoid cutting your power supply.
+
+Note: Don't get them backwards!  You can use a multimeter to double check positive goes to M+.
 
 Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.
 
@@ -19,7 +21,11 @@ Plug in your Adafruit 12v power supply.
 
 ## Software
 
-Download and install [Arduino software](http://arduino.cc/hu/Main/Software), the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library), and the [FrequencyTimer2 library](http://arduino.cc/playground/Code/FrequencyTimer2).  The libraries goes in Arduino/libraries/
+Download and install [Arduino software](http://arduino.cc/hu/Main/Software), the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library), and the [FrequencyTimer2 library](http://arduino.cc/playground/Code/FrequencyTimer2).  
+
+In Windows, the library goes in Arduino/libraries/AFMotor
+
+In OSX the library goes in Documents/Arduino/libraries/AFMotor 
 
 In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
 

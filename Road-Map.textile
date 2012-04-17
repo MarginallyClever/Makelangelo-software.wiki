@@ -1,4 +1,4 @@
-# Planned
+h2. Planned
 
 * Better interpolation between line segments (don't slow down if you don't need to)
   __Merged into master branch 2012-04-17__
@@ -6,7 +6,7 @@
 * Self-centering
 * Easier assembly
 
-# Proposed
+h2. Proposed
 
 * Easy interpolation from vector image to gcode [which draw will understand and execute]
   __This is a huge project outside the scope of Drawbot code.  Look at projects like CAMBAM to do this for you.__

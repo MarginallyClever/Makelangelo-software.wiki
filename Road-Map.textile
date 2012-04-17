@@ -1,7 +1,14 @@
-* A way to raise & lower the pen
+# Planned
+
 * Better interpolation between line segments (don't slow down if you don't need to)
+  __Merged into master branch 2012-04-17__
+* A way to raise & lower the pen
 * Self-centering
 * Easier assembly
 
-* Easy interpolation from vector image to Gcode [which draw will understand and execute]
+# Proposed
+
+* Easy interpolation from vector image to gcode [which draw will understand and execute]
+  __This is a huge project outside the scope of Drawbot code.  Look at projects like CAMBAM to do this for you.__
 * Better UI for etch a sketch [ currently is Java base I believe which is not user friendly for beginner ]
+  __citation needed.__

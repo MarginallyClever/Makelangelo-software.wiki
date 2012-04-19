@@ -5,6 +5,7 @@ h2. Planned
 * A way to raise & lower the pen
 * Self-centering
 * Easier assembly
+* Read DXF files directly, scale & translate to remove Cambam from image processing pipeline.
 
 h2. Proposed
 

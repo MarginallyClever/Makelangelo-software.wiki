@@ -23,9 +23,9 @@ Plug in your Adafruit 12v power supply.
 
 Download and install [Arduino software](http://arduino.cc/hu/Main/Software).
 
-Download and install the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  In Windows, the files go in Arduino/libraries/AFMotor.  In OSX the library goes in Documents/Arduino/libraries/AFMotor.
+Download and install the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  In Windows, the files go in [the Arduino software]/libraries/AFMotor.  In OSX the library goes in /Documents/Arduino/libraries/AFMotor.
 
-Download and install the [FrequencyTimer2 library](http://arduino.cc/playground/Code/FrequencyTimer2).  In Windows, the files go in Arduino/libraries/FrequencyTimer2.  In OSX the library goes in Documents/Arduino/libraries/FrequencyTimer2.
+Download and install the [FrequencyTimer2 library](http://arduino.cc/playground/Code/FrequencyTimer2).  In Windows, the files go in [the Arduino software]/libraries/FrequencyTimer2.  In OSX the library goes in /Documents/Arduino/libraries/FrequencyTimer2.
 
 In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
 

@@ -51,7 +51,7 @@ Center the plotter: gently turn the bobbins until the plotter is at O.  I recomm
 
 ## GUI
 
-Double click ./java/DrawbotGUI.jar.
+Double click ./java/DrawbotGUI.jar. **at present DrawbotGUI.jar is only confirmed to work in Windows.**
 
 In GUI Settings > Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.
 

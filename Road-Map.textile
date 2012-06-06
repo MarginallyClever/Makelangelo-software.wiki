@@ -1,15 +1,11 @@
 h2. Planned
 
-* Better interpolation between line segments (don't slow down if you don't need to)
-  __Merged into master branch 2012-04-17__
 * A way to raise & lower the pen
 * Self-centering
 * Easier assembly
-* Read DXF files directly, scale & translate to remove Cambam from image processing pipeline.
 
 h2. Proposed
 
-* Easy interpolation from vector image to gcode [which draw will understand and execute]
-  __This is a huge project outside the scope of Drawbot code.  Look at projects like CAMBAM to do this for you.__
-* Better UI for etch a sketch [ currently is Java base I believe which is not user friendly for beginner ]
-  __citation needed.__
+* Better Java UI for etch a sketch
+* Better TSP solving for shorter paths
+* Moving more code into the Java app and simplifying the Arduino code.

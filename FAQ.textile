@@ -1,3 +1,12 @@
+h2. General questions
+
+h3. How does it work?!
+
+Two motors at the top corners of a vertical board pull strings attached to a pen.  For any point on the board I can use Pythagorean Theorem to find the the length of each string.  The motors then pull the strings at the correct speed to move from point A to point B.  The Java software automates the process of sending hundreds (even thousands) of commands, one after another, to draw large pictures.
+
+
+h2. Assembly questions  
+
 h3. My code won't compile.
 
 The only known error is when AFMotor library is installed in the wrong location.  Consult the Adafruit website for more details.

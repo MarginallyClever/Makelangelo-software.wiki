@@ -12,6 +12,10 @@ h3.  Can you go the other way?  If you know the string lengths can you find X an
 
 Yep!  Arccos() is your friend.
 
+h3. Where can I find more info about DrawBot?
+
+"Marginally Clever":http://www.marginallyclever.com/
+
 h2. Assembly questions  
 
 h3. My code won't compile.
@@ -72,7 +76,3 @@ LIMYMIN is not quite right.  Remeasure distance PO.
 h3. I run "DEMO;" and my pictures are skewed to one side.
 
 The pen must start at O.  Even a little to one side and the simulation will not match reality.
-
-h3. Where can I find more info about DrawBot?
-
-"Marginally Clever":http://www.marginallyclever.com/

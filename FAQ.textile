@@ -4,6 +4,13 @@ h3. How does it work?!
 
 Two motors at the top corners of a vertical board pull strings attached to a pen.  For any point on the board I can use Pythagorean Theorem to find the the length of each string.  The motors then pull the strings at the correct speed to move from point A to point B.  The Java software automates the process of sending hundreds (even thousands) of commands, one after another, to draw large pictures.
 
+h3.  What do you mean, "Pythagorean Theorem"?
+
+Pick a spot on a board.  Draw a line straight up and call it 'Y'.  Draw a line from where X hits the top to one of the top corners and call it 'X'.  The square root of Y*Y+X*X is the length of the string from that corner to the spot you picked.  Repeat for the other corner.
+
+h3.  Can you go the other way?  If you know the string lengths can you find X and Y?
+
+Yep!  Arccos() is your friend.
 
 h2. Assembly questions  
 

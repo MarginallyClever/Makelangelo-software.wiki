@@ -2,6 +2,8 @@ If you have created any g-code suitable to run on the drawbot, please link to it
 
 In the meantime here are some pictures of drawbot prints.
 
+"Seattle Mini Maker Faire":http://www.marginallyclever.com/2012/06/drawbot-the-seattle-mini-maker-fair/
+
 "Vancouver Mini Maker Faire Fundraiser":http://imgur.com/a/Z2F4e
 
 "The 'SingleLine' subreddit":http://www.reddit.com/r/SingleLine/ has all kinds of artwork that your machine can draw, even without pen up/down.

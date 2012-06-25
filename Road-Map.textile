@@ -2,10 +2,6 @@ h2. Planned
 
 * A way to raise & lower the pen
 * Self-centering
+* Automatic pen changer
 * Easier assembly
-
-h2. Proposed
-
-* Better Java UI for etch a sketch
-* Better TSP solving for shorter paths
 * Moving more code into the Java app and simplifying the Arduino code.

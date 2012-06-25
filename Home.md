@@ -4,7 +4,6 @@ Welcome to the DrawBot wiki!
 * [Assembly instructions](wiki/Assembly)
 * [Using the software](wiki/Using-the-Software)
 * [Programming gcode](http://www.marginallyclever.com/2012/03/drawbot-g-code-tutorial/)
-* [Converting Illustator files to gcode, an illustrated primer](http://imgur.com/a/PvR85)
 * [Gallery](wiki/Gallery) Add your creations here.
 * [FAQ](wiki/FAQ)
 * [Future work](wiki/Road-Map)

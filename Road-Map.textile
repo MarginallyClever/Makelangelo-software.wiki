@@ -1,7 +1,9 @@
-h2. Planned
-
-* A way to raise & lower the pen
-* Self-centering
+* Pen up/down
+* Limit switches & self-centering
+* Attaching pens to the plotter with magnets
 * Automatic pen changer
-* Easier assembly
+* Multilingual support
 * Moving more code into the Java app and simplifying the Arduino code.
+* Easier assembly?
+* Better documentation?
+* Lesson plans for teachers

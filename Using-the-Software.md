@@ -3,6 +3,7 @@
 1. Connect the robot to the computer via USB cable and start the software.
 
 Mac: (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Mac_OS_X -jar DrawbotGUI.jar**
+
 Win: (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Windows -jar DrawbotGUI.jar**
 
 1. Green text should appear at the bottom of the screen, including the phrase "== HELLO WORLD ==".  The menu item "Draw" at the top of the window should turn from grey to black.  If this does not happen, click Settings > Port > and choose the one your robot is connected to.  When you get the port right it will connect automatically and remember your settings.

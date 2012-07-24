@@ -37,24 +37,10 @@ Upload your Arduino code.  If you get a compile error, AFMotor is probably in th
 
 Put the bobbins on the stepper shafts.  Bobbins have a hole in the side for an M3 screw.  
 
+Mount the motors on the wall.  Your kit should include L brackets that make wall assembly a little easier.
+Screw the M3 spacers into the motor face.  Screw the M3s through the L brackets and into the spacers.  Put some other screws through the front of the L bracket and into your wall/board.
+
 Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   Click Settings > Load bobbins and follow the prompts on screen.  Avoid loading more than your machine needs.  The diagonal distance across your drawing area is enough.
 
 Attach the plotter to the other end of the strings.  Another loop will be easy to detach when necessary and never let go at the wrong moment.
 
-## Calibration
-
-Make a small mark on the your drawing surface that will mark calibration point O.
-
-Center the plotter: gently turn the bobbins until the plotter is at O.  I recommend you only do this with the power off.
-
-## GUI
-
-Double click ./java/DrawbotGUI.jar. *At present DrawbotGUI.jar is only confirmed to work in Windows.*
-
-In GUI Settings > Config tell the robot how far from point O to each edge of the drawing area.  Top is from O straight up to the line M1M2.  Left is from O horizontally to M1.  Right is from O horizontally to M2.  Bottom is from O down to whatever you like.
-
-File > Open a sample file from ./gcode/ or load one of your own creations.
-
-Draw > Start.
-
-If your drawing is coming out wierd, check the [FAQ](../wiki/FAQ).

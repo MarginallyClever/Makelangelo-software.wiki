@@ -1,32 +1,12 @@
 ## If this is your first time using the robot
 
 1. Connect the robot to the computer via USB cable and start the software.
-
-Mac: (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Mac_OS_X -jar DrawbotGUI.jar**
-
-Win: (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Windows -jar DrawbotGUI.jar**
-
-1. Click Settings > Port > and choose the one your robot is connected to.
-
-Mac: /dev/tty.usbmodem*** (the *** part changes)
-
-Win: COM# (where # is a number.  You probably want the last one in the list)
-
-When you get the port right green text should appear at the bottom of the screen, including the phrase "HELLO WORLD".  The menu item "Draw" at the top of the window should turn from grey to black.  If this is your first time running this robot, the next two steps will happen automatically.
-1. A popup box will appear.  (Click Settings > "Configure machine limits" to return here.)  The four values are TOP, BOTTOM, LEFT, and RIGHT.  Mark a dot in the center of your drawing area (C).  Imagine a line going from the center of the left motor (L) to the center of the right motor (R).  
-
-TOP is the distance from C straight up to line LR.  
-
-BOTTOM is the distance from from C down to the end of your drawing area (wherever the pen holder would hit something).  This should be the same as TOP, unless you're getting fancy and put C somewhere interesting on the board.
-
-LEFT is the distance from C to a line straight down from the center of L.
-
-RIGHT is the distance from C to a line straight down from the center of R.
-
-_add picture to explain_
-
+on Mac, (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Mac_OS_X -jar DrawbotGUI.jar** . On Win, (install path)/java/>**java -classpath RXTXcomm.jar -Djava.library.path=classes/rxtxnative/Windows -jar DrawbotGUI.jar**
+1. Click Settings > Port > and choose the one your robot is connected to.  On Mac: /dev/tty.usbmodem*** _The *** part changes._  On Win: COM# _# is a number.  You probably want the last one in the list._  When you get the port right green text should appear at the bottom of the screen, including the phrase "HELLO WORLD".  The menu item "Draw" at the top of the window should turn from grey to black.  If this is your first time running this robot, the next two steps will happen automatically.
+1. A popup box will appear.  (Click Settings > "Configure machine limits" to return here.)  The four values are TOP, BOTTOM, LEFT, and RIGHT.  Mark a dot in the center of your drawing area (C).  Imagine a line going from the center of the left motor (L) to the center of the right motor (R).  TOP is the distance from C straight up to line LR.  BOTTOM is the distance from from C down to the end of your drawing area (wherever the pen holder would hit something).  This should be the same as TOP, unless you're getting fancy and put C somewhere interesting on the board.  LEFT is the distance from C to a line straight down from the center of L.  RIGHT is the distance from C to a line straight down from the center of R.  _add picture to explain_
 1. A popup will appear.  (Click Settings > "Configure paper limits" to return here.)  This process is the same as configuring your machine limits (see previous step) and are relative to the same point on the board.  I find it very helpful to mark the drawing area so I know how to line up the next piece of paper without re-measuring.
-1. Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   Click Settings > Load bobbins and follow the prompts on screen.  Avoid loading more than your machine needs.  The diagonal distance across your drawing area is enough.
+
+Your java program will now remember your machine limits, paper position, and USB port for next time.
 
 ## Loading an image
 

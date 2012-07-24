@@ -35,13 +35,11 @@ Upload your Arduino code.  If you get a compile error, AFMotor is probably in th
 
 ## Mechanics
 
-Put the bobbins on the stepper shafts.  A small piece (5cm?) of electrical tape around the stepper shafts will make a tight fit.
+Put the bobbins on the stepper shafts.  Bobbins have a hole in the side for an M3 screw.  
 
-Attach the string to the bobbins.
+Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   Click Settings > Load bobbins and follow the prompts on screen.  Avoid loading more than your machine needs.  The diagonal distance across your drawing area is enough.
 
-Wind thread onto your bobbins.  If you are feeling confident about changing code, use loadSpool() in setup().  By default it loads 5m onto one bobbin, and you can easily alter this to load more or less to either bobbin.
-
-Attach the plotter to the other end of the strings.  A slip knot will be easy to remove and never let go at the wrong moment.
+Attach the plotter to the other end of the strings.  Another loop will be easy to detach when necessary and never let go at the wrong moment.
 
 ## Calibration
 

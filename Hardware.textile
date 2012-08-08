@@ -1,7 +1,7 @@
 * One Arduino Duemilanova 328 or better ($30)
 * One USB cable to connect the Arduino to your PC ($1)
 * One Adafruit stepper motor shield ($20)
-* Two NEMA17 stepper motors ($30)
+* Two NEMA17 stepper motors rated at lower than 0.5A ($30)
 * One 12 volt, 2 amp power supply ($15)
 * Two sewing machine bobbins ($1)
 * >=10m of sewing thread or fishing line. I used nylon thread.

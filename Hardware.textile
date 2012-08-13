@@ -7,3 +7,4 @@
 * Two 3D printed motor mounts ($4)
 * One 3D printed pen holder ($4)
 * One spool of thread or fishing line.
+* Eight flat-headed M3 screws

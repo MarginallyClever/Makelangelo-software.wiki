@@ -1,31 +1,38 @@
 # Assembly
-Picture the L(left) stepper and the R(right) stepper are at the ends of a line LR.  LR runs horizontally across the top of the rectangular drawing area that measures W*H.  Halfway between L & R is point P.  Halfway between P and the bottom of the drawing area is point O, which should be in the middle of the board. The computer thinks O is at (0,0), L is at (-W/2,H/2).  It thinks P is at (0,H/2).
 
-There are four major parts to assembly: The Wiring, the software, the mechanics, and the GUI.
+There are five major parts to assembly: The theory, the wiring, the software, the mechanics, and the GUI.
+
+## Theory
+
+Imagine a grid on the surface where you will be drawing.  The grid is W wide and H tall.  The center of the drawing area O is (0,0).  The left motor L is at (-W/2,H/2).  R is at (W/2,H/2).
 
 ## Wiring
 
+_Note: If you have purchased your Adafruit Motor Shield directly from Adafruit, you will have to assemble it yourself.  Please follow their documentation._
+
 Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-robots/DrawBot/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
 
-Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  If your kits came from us, match the colors in the picture.  If your wire colors differ, see the FAQ.
+If your wire colors are red/green/blue/yellow: Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  Match the colors in the picture.
+
+If your wire colors are black/red/blue/green: Stepper L is connected to M1 (red & blue) and M2 (green & black) on the Adafruit shield.
 
 If you only have the power supply, cut the male end off, strip a few mm of the wires, and attach it to the Adafruit shield where it says M+/GND.  You can also use a female plug (as in the picture above) to avoid cutting your power supply.
 
-Note: Don't get them backwards!  You can use a multimeter to double check positive goes to M+.
+_Note: Don't get them backwards!  You can use a multimeter to double check positive goes to M+._
 
-Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.
-
-Plug your Arduino to the PC with the USB cable.
+Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.  A jumper is a little black rectangle piece that makes two pins touch each other.  You shouldn't have to force anything to slide it off.
 
 Plug in your Adafruit 12v power supply.
+
+Plug your Arduino to the PC with the USB cable.
 
 ## Software
 
 Download and install [Arduino software](http://arduino.cc/hu/Main/Software).
 
-Download and install the [Adafruit stepper shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library).  In Windows, the files go in [the Arduino software]/libraries/AFMotor.  In OSX the library goes in /Documents/Arduino/libraries/AFMotor.
+Download and install the code in this GitHub repository.
 
-Download and install the [FrequencyTimer2 library](http://arduino.cc/playground/Code/FrequencyTimer2).  In Windows, the files go in [the Arduino software]/libraries/FrequencyTimer2.  In OSX the library goes in /Documents/Arduino/libraries/FrequencyTimer2.
+Copy the AFMotorDrawbot files (./arduino/libraries/AFMotorDrawbot) to the Arduino libraries.  In Windows, the files go in [the Arduino software]/libraries/AFMotorDrawbot.  In OSX the library goes in /Documents/Arduino/libraries/AFMotorDrawbot.
 
 In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
 
@@ -38,9 +45,11 @@ Upload your Arduino code.  If you get a compile error, AFMotor is probably in th
 Put the bobbins on the stepper shafts.  Bobbins have a hole in the side for an M3 screw.  
 
 Mount the motors on the wall.  Your kit should include L brackets that make wall assembly a little easier.
-Screw the M3 spacers into the motor face.  Screw the M3s through the L brackets and into the spacers.  Put some other screws through the front of the L bracket and into your wall/board.
+Screw the M3 spacers into the motor face.  Screw the M3s through the L brackets and into the spacers.  Put some other screws (drywall screws?) through the front of the L bracket and into your wall/board.
 
-Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   Click Settings > Load bobbins and follow the prompts on screen.  Avoid loading more than your machine needs.  The diagonal distance across your drawing area is enough.
+Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   To make a loop, fold the end of the string over on itself and then tie [an overhand knot](http://www.animatedknots.com/overhand/index.php).
+
+Wind the string on each bobbin.  Click Settings > Jog Motors and click "IN" until you've wound enough string that it holds on its own.  Loading more than your machine needs may make your machine less accurate.  The diagonal distance across your drawing area is long enough.
 
 Attach the plotter to the other end of the strings.  Another loop will be easy to detach when necessary and never let go at the wrong moment.
 

@@ -14,7 +14,7 @@ Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-ro
 
 If your wire colors are red/green/blue/yellow: Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  Match the colors in the picture.
 
-If your wire colors are black/red/blue/green: Stepper L is connected to M1 (red & blue) and M2 (green & black) on the Adafruit shield.
+If your wire colors are red/blue/green/black: Stepper L is connected to M1 (red & blue) and M2 (green & black) on the Adafruit shield.
 
 If you only have the power supply, cut the male end off, strip a few mm of the wires, and attach it to the Adafruit shield where it says M+/GND.  You can also use a female plug (as in the picture above) to avoid cutting your power supply.
 

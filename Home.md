@@ -6,4 +6,3 @@ Welcome to the DrawBot wiki!
 * [Programming gcode](http://www.marginallyclever.com/2012/03/drawbot-g-code-tutorial/)
 * [Gallery](wiki/Gallery) Add your creations here.
 * [FAQ](wiki/FAQ)
-* [Future work](wiki/Road-Map)

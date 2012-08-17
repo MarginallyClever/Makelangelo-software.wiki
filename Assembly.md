@@ -26,6 +26,8 @@ Plug in your Adafruit 12v power supply.
 
 Plug your Arduino to the PC with the USB cable.
 
+Read here for information on [how to add limit switches](Adding-limit-switches).
+
 ## Software
 
 Download and install [Arduino software](http://arduino.cc/hu/Main/Software).

@@ -1,9 +1,0 @@
-* Pen up/down
-* Limit switches & self-centering
-* Attaching pens to the plotter with magnets
-* Automatic pen changer
-* Multilingual support
-* Moving more code into the Java app and simplifying the Arduino code.
-* Easier assembly?
-* Better documentation?
-* Lesson plans for teachers

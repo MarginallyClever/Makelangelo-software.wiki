@@ -1,6 +1,6 @@
 ## If this is your first time using the robot
 
-Start the software.  On Mac, double click on (install path)/java/osx_runme.sh.  On Windows, double click on (install path)/java/windows_runme.bat.
+Start the software.  On Mac, double click on (install path)/java/OSX/start.sh.  On Windows, double click on (install path)/java/Windows/start.bat.
 
 Tell the software how to "phone" the robot.  Click Settings > Port > and choose the one your robot is connected to.  
 

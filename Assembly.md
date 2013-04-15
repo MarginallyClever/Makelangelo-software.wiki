@@ -8,9 +8,9 @@ Imagine a grid on the surface where you will be drawing.  The grid is W wide and
 
 ## Wiring
 
-_Note: If you have purchased your Adafruit Motor Shield directly from Adafruit, you will have to assemble it yourself.  Please follow their documentation._
+_Note: If you have purchased your Adafruit Motor Shield directly from Adafruit, you will have to assemble it yourself.  Please follow [their documentation](http://www.ladyada.net/make/mshield/make.html)._
 
-Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/i-make-robots/DrawBot/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
+Attach the shield to the Arduino. ![Wiring Diagram](https://github.com/MarginallyClever/Makelangelo/blob/master/wiring.jpg?raw=true)  Notice how the M3M4 are on the same end as the (silver) USB connector.  This is the same for every kind of Arduino I've assembled.
 
 If your wire colors are red/green/blue/yellow: Stepper L is connected to M1 (red & green) and M2 (blue & yellow) on the Adafruit shield.  Stepper R is attached to M3 & M4 in the same way.  Match the colors in the picture.
 

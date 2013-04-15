@@ -2,6 +2,14 @@
 
 There are five major parts to assembly: The theory, the wiring, the software, the mechanics, and the GUI.
 
+## Ain't Got No Time For That!
+
+[Soldering the motor shield](http://www.youtube.com/watch?v=9cRiswOgd-E)
+
+[Assembling the box](http://www.youtube.com/watch?v=f1BX8GT2AQU)
+
+[Assembling the pen holder](http://www.youtube.com/watch?v=YYBOPB8tsi8)
+
 ## Theory
 
 Imagine a grid on the surface where you will be drawing.  The grid is W wide and H tall.  The center of the drawing area O is (0,0).  The left motor L is at (-W/2,H/2).  R is at (W/2,H/2).

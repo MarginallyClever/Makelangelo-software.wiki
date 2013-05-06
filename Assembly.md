@@ -2,7 +2,7 @@
 
 There are five major parts to assembly: The theory, the wiring, the software, the mechanics, and the GUI.
 
-## Ain't Got No Time For That!
+## Videos
 
 [Soldering the motor shield](http://www.youtube.com/watch?v=9cRiswOgd-E)
 
@@ -44,22 +44,22 @@ Download and install the code in this GitHub repository.
 
 Copy the AFMotorDrawbot files (./arduino/libraries/AFMotorDrawbot) to the Arduino libraries.  In Windows, the files go in [the Arduino software]/libraries/AFMotorDrawbot.  In OSX the library goes in /Documents/Arduino/libraries/AFMotorDrawbot.
 
-In Arduino select Tools->Board and choose your board time (Duemilanove, Uno, Mega...)
+Run Arduino.
 
-In Arduino select Tools->Port and choose the port your Arduino is connected to.
+Select Tools->Board and choose UNO.
 
-Upload your Arduino code.  If you get a compile error, AFMotor is probably in the wrong place.  If you get an upload error you probably chose the wrong port in the previous step.
+Select Tools->Port and choose the port your Arduino is connected to.  In Windows it will probably be the last COM port.  In OSX it will be something like /dev/tty.usbmodem1131.
+
+Double click on the ./arduino/arduino.ino file, which should open in the Arduino program.
+
+Click the "upload" button.  If you get a _compile error_, AFMotor is probably in the wrong place.  If you get an _upload error_ try another port.
 
 ## Mechanics
 
-Put the bobbins on the stepper shafts.  Bobbins have a hole in the side for an M3 screw.  
-
-Mount the motors on the wall.  Your kit should include L brackets that make wall assembly a little easier.
-Screw the M3 spacers into the motor face.  Screw the M3s through the L brackets and into the spacers.  Put some other screws (drywall screws?) through the front of the L bracket and into your wall/board.
+Put the bobbins on the stepper shafts.  Bobbins have a hole in the side for an M3 screw.  The screw should touch the flat part of each motor shaft to make sure that when the motor turns the bobbin does, too.
 
 Attach some string to each bobbin.  The easiest way to attach string is to tie a loop into the end of the string and then hook the loop over the set screw in the bobbin.   To make a loop, fold the end of the string over on itself and then tie [an overhand knot](http://www.animatedknots.com/overhand/index.php).
 
 Wind the string on each bobbin.  Click Settings > Jog Motors and click "IN" until you've wound enough string that it holds on its own.  Loading more than your machine needs may make your machine less accurate.  The diagonal distance across your drawing area is long enough.
 
-Attach the plotter to the other end of the strings.  Another loop will be easy to detach when necessary and never let go at the wrong moment.
-
+Attach the plotter to the other end of the strings.  Another loop will be easy to detach when necessary and never let go at the wrong moment.  With the v12 pen holder I like to use a piece of wire as a hook to "fish" the loop through the holes on the pen holder.  I put a 20mm * 5mm piece of cardboard or a toothpick through the loop and then I let gravity pull the string tight, trapping the cardboard in the hole.

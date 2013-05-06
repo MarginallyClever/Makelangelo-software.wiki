@@ -1,3 +1,5 @@
+_Please note:  This document is out of date for the Makelangelo v2 which no longer uses the right angle brackets.  It is here only for as a historical record and for those who want to have fun getting experimental._
+
 Limit switches are great.  They can prevent catastrophic disasters (like winding up too much string) and give your robot the power to find itself - meaning it can automatically recenter.
 
 Connect a separate wire to each of the following pins: A3, A5, GND (next to A5), and GND (next to A3).

@@ -1,3 +1,7 @@
+h2. If this document doesn't help
+
+Visit "The official Makelangelo support forums":http://marginallyclever.com/forum/
+
 h2. General questions
 
 h3. How does it work?!

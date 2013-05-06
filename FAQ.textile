@@ -61,7 +61,7 @@ h3. I run "G00 X5;" and the plotter moves downward.
 One of your bobbins is wound clockwise and the other is counterclockwise.  Make them match.
 
 h3. I run "G00 Y5;" and the plotter moves downward.
-I run "DEMO;" and my picture is small on top, big on the bottom (shaped like a smile).
+h3. My picture is small on top, big on the bottom (shaped like a smile).
 
 Your motors are turning the wrong way or your bobbins are wound in reverse.
 
@@ -73,10 +73,10 @@ should be reversed like this:
 #define REEL_IN         BACKWARD
 #define REEL_OUT        FORWARD
 
-h3. I run "DEMO;" and my pictures are tall & thin / short & fat
+h3. My pictures are tall & thin / short & fat
 
 LIMYMIN is not quite right.  Remeasure distance PO.
 
-h3. I run "DEMO;" and my pictures are skewed to one side.
+h3. My pictures are skewed to one side.
 
 The pen must start at O.  Even a little to one side and the simulation will not match reality.

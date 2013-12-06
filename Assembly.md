@@ -38,7 +38,7 @@ Read here for information on [how to add limit switches](Adding-limit-switches).
 
 ## Software
 
-Download and install [Arduino software](http://arduino.cc/hu/Main/Software).
+Download and install [Arduino software](http://arduino.cc/en/Main/Software).
 
 Download and install the code in this GitHub repository.
 

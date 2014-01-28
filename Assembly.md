@@ -28,7 +28,7 @@ If you only have the power supply, cut the male end off, strip a few mm of the w
 
 _Note: Don't get them backwards!  You can use a multimeter to double check positive goes to M+._
 
-Remove the jumper on the adafruit shield next to the M+/GND.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.  A jumper is a little black rectangle piece that makes two pins touch each other.  You shouldn't have to force anything to slide it off.
+Make sure the jumper on the adafruit shield next to the M+/GND is ON.  This tells the board to use the power from the 12v2a supply, not the USB 5v0.3a.  A jumper is a little black rectangle piece that makes two pins touch each other.  You shouldn't have to force anything to slide it on/off.
 
 Plug in your Adafruit 12v power supply.
 

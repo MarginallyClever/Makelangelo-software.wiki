@@ -1,1 +1,1 @@
-Everything has been moved to a new home at http://learn.marginallyclever.com/index.php/Makelangelo_2
+Everything has been moved to a new home at http://learn.marginallyclever.com/

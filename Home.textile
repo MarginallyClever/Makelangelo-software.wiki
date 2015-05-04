@@ -24,8 +24,13 @@ Start Eclipse, then choose File > Import > Existing projects into workspace > Se
 
 Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
 
-Select _Makelangelo > Run As > Java Application_
-Makelangelo should run!
+Select Right click on Makelangelo > Run As > Java Application.
+
+Makelangelo should run!  Make changes to the code and run again to see the effect.  
+
+When you are ready to share you changes, send us a "pull request.":https://help.github.com/articles/creating-a-pull-request/  
+
+Don't forget to check our "issues list":https://github.com/MarginallyClever/Makelangelo/issues to see the roadmap and our list of current challenges.
 
 h2. Help
 

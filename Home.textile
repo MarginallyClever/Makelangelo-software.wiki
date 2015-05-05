@@ -14,7 +14,8 @@ h3. Technical Requirements
 
 * "Java Development Kit (7 or 8)":http://www.oracle.com/technetwork/java/javase/downloads/index.html
 * "Eclipse IDE for Java Developers (Indigo and up)*":https://www.eclipse.org/downloads/
-    * Note* if your Eclipse is less than Indigo, you still have the option of using it. You will just need to provide Maven integration via the m2e Eclipse plugin.
+
+**"Note*"** If your Eclipse is older than Indigo, you still have the option of using it. You will just need to provide Maven integration via the m2e Eclipse plugin.
 
 h3. Steps
 
@@ -24,6 +25,8 @@ h3. Steps
 # Select Right click on Makelangelo > Run As > Java Application.
 
 Makelangelo should run!  Make changes to the code and run again to see the effect.  
+
+h3. Contributing
 
 When you are ready to share you changes, send us a "pull request.":https://help.github.com/articles/creating-a-pull-request/  
 

@@ -12,7 +12,7 @@ Thank you to Chris Mills for contributing these instructions.
 
 h3. Technical Requirements
 
-* "Java Development Kit (7 or 8)":http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* "Java Development Kit [7 or 8]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
 * "Eclipse IDE for Java Developers (Indigo and up)*":https://www.eclipse.org/downloads/
 
 **Note** If your Eclipse is older than Indigo, you still have the option of using it. You will just need to provide Maven integration via the m2e Eclipse plugin.

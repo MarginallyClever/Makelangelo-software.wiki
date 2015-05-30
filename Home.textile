@@ -16,11 +16,13 @@ Makelangelo uses Apache Maven for dependency management and build artifact confi
 
 h4. Quick start
 
-@git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo
+@
+git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo
 cd ~/Makelangelo
-script/bootstrap@
+script/bootstrap
+@
 
-The previous command line snippets will clone the latest development branch to your home directory, change directory into your newly cloned git repository, and run the bootstrap script that downloads an Apache Maven wrapper and installs the project into your local Maven repository.
+The previous command line snippets will clone the latest development branch to your home directory, change directory into your newly cloned git repository, and run the bootstrap script that downloads an Apache Maven wrapper, downloads project dependencies and installs the project into your local Maven repository.
 
 h5. IDEs known to be used by project contributors 
 * "Eclipse IDE for Java Developers [Indigo and up, 3.7+]*see note below":https://www.eclipse.org/downloads/
@@ -35,7 +37,9 @@ h3. Steps
 
 # If you don't already have it, clone the "Makelangelo dev branch":https://github.com/MarginallyClever/Makelangelo/tree/dev this project to a folder on your computer.
 
-@git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
+@
+git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo
+@
 
 Note: ~/Makelangelo directory can be a path of your choice.
 

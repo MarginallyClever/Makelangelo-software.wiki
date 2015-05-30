@@ -35,12 +35,9 @@ h5. Standalone Maven
 h3. Steps
 
 # If you don't already have it, clone the "Makelangelo dev branch":https://github.com/MarginallyClever/Makelangelo/tree/dev to a folder on your computer.
-
-@git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
-the above snippet is all one command, GitHub/textile formatting is splitting it onto two lines.
-
-Note: ~/Makelangelo directory can be a path of your choice.
-
+    @git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
+    Note: the above snippet is all one command, GitHub/textile formatting is splitting it onto two lines.
+    Also Note: ~/Makelangelo directory can be a path of your choice.
 # Read the "IDE Specific Steps" to learn how to configure your IDE for Makelangelo development.
 
 h4. IDE Specific Steps

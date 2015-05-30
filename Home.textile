@@ -60,7 +60,7 @@ h4. Exporting a jar file
 Instructions for exporting a jar file have not yet been written.
 
 h5. Further reading for exporting a jar in Maven
-* http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/
+* "http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/":http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/
 
 h3. Contributing
 

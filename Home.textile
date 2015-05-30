@@ -6,17 +6,21 @@ h1. Developers
 
 _How to get started hacking on the Makelangelo project_
 
-h3. Thanks
-
-Thank you to Chris Mills for contributing these instructions.
-
 h3. Technical Requirements for Makelangelo Java Application 
 
 * "Java Development Kit [version 7+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 h4. IDE and build tools
 
-Makelangelo uses Apache Maven for dependency management and build artifact configuration. In order to easily build the source code, you either need to use an IDE with Maven support, or have Maven installed as a standalone executable accessible on the command line.   
+Makelangelo uses Apache Maven for dependency management and build artifact configuration. In order to easily build the source code, you might want either an IDE with Maven support, or have Maven installed as a standalone executable accessible on the command line. An operating system agnostic Maven "wrapper" executable is also provided to get you started as soon as possible, see the "Quick start" section for more details.
+
+h4. Quick start
+
+@git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo
+cd ~/Makelangelo
+script/bootstrap@
+
+The previous command line snippets will clone the latest development branch to your home directory, change directory into your newly cloned git repository, and run the bootstrap script that downloads an Apache Maven wrapper and installs the project into your local Maven repository.
 
 h5. IDEs known to be used by project contributors 
 * "Eclipse IDE for Java Developers [Indigo and up, 3.7+]*see note below":https://www.eclipse.org/downloads/
@@ -31,11 +35,15 @@ h3. Steps
 
 # If you don't already have it, clone the "Makelangelo dev branch":https://github.com/MarginallyClever/Makelangelo/tree/dev this project to a folder on your computer.
 
+@git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
+
+Note: ~/Makelangelo directory can be a path of your choice.
+
 h4. IDE Specific Steps
 
 h5. Eclipse 
 
-# Start Eclipse, then choose File > Import > Existing projects into workspace > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
+# Start Eclipse, then choose File > Import >  Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
 # Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
 # Select Right click on Makelangelo > Run As > Java Application.
 
@@ -50,3 +58,7 @@ Don't forget to check our "issues list":https://github.com/MarginallyClever/Make
 h2. Help
 
 Please visit "Makelangelo support forums":https://www.marginallyclever.com/forum/viewforum.php?f=22
+
+h3. Thanks
+
+Thank you to Chris Mills for contributing these instructions.

@@ -33,7 +33,7 @@ the above snippet is all one command, GitHub/textile formatting is splitting it 
 
 The previous command line snippets will clone the latest development branch to your home directory, change directory into your newly cloned git repository, and run the bootstrap script that downloads an Apache Maven wrapper, downloads project dependencies and installs the project into your local Maven repository.
 
-h4. Steps
+h4. Setup Steps
 
 # If you don't already have it, clone the "Makelangelo dev branch":https://github.com/MarginallyClever/Makelangelo/tree/dev to a folder on your computer.
     @git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
@@ -54,6 +54,13 @@ Makelangelo should run!  Make changes to the code and run again to see the effec
 h5. IntelliJ
 
 Instructions for IntelliJ have not yet been written.
+
+h4. Exporting a jar file
+
+Instructions for exporting a jar file have not yet been written.
+
+h5. Further reading for exporting a jar in Maven
+* http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/
 
 h3. Contributing
 

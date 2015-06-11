@@ -57,7 +57,7 @@ Instructions for IntelliJ have not yet been written.
 
 h4. Exporting a jar file
 
-Instructions for exporting a jar file have not yet been written.
+"See Instructions for exporting a jar file for release.":https://github.com/MarginallyClever/Makelangelo/wiki/Exporting-a-jar-file-for-Release
 
 h5. Further reading for exporting a jar in Maven
 * "http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/":http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/

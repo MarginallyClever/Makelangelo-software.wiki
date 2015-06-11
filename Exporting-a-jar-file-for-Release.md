@@ -24,4 +24,5 @@ The console view in Eclipse will display the output from running your Maven run 
 
 Where {version.name} is something like v7.1.0
 
+# Further readings
 It is recommend to read over [this tutorial](http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/).

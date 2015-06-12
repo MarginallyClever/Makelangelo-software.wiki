@@ -10,14 +10,15 @@ A Maven run configuration for the "package" goal is necessary for taking the com
 
 Step 1. Right click on your Maven Project
 
-
+**need screenshots.**
 
 Step 2. Select "Maven Build" and create a new one. 
 
-
+**need screenshots.**
 
 Step 3. Use the screenshot to create a run configuration for the package goal.
 
+**need screenshots.**
 
 
 The console view in Eclipse will display the output from running your Maven run configuration. This will detail where to find jars. The runnable jar is Makelangelo-{version.name}-jar-with-dependencies.jar NOT Makelangelo-{version.name}.jar 

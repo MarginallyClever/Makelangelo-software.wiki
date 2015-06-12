@@ -1,10 +1,10 @@
-# Running "package" from the command line
+# Running the Maven "package" goal from the command line
 
 ```shell
 mvn clean package
 ```
 
-# Creating a "package" goal run configuration in Eclipse
+# Creating a  run configuration in Eclipse for the Maven "package" goal
 
 A Maven run configuration for the "package" goal is necessary for taking the compiled code and packaging it in a runnable JAR. See screenshots below which detail how to create one.
 

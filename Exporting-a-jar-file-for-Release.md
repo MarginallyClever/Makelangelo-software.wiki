@@ -1,4 +1,4 @@
-# Running the Maven "package" goal from the command line
+# Running the Maven "package" phase from the command line
 
 ```shell
 mvn clean package

@@ -4,19 +4,21 @@
 mvn clean package
 ```
 
-# Creating a  run configuration in Eclipse for the Maven "package" phase
+# Creating a run configuration in Eclipse for the Maven "package" phase
 
-A Maven run configuration for the "package" goal is necessary for taking the compiled code and packaging it in a runnable JAR. See screenshots below which detail how to create one.
+A Maven run configuration for the "package" goal is necessary for taking the compiled code and packaging it in a runnable JAR. See steps with accompanying screenshots below which detail how to create one via the Project Explorer view. These steps should also be applicable to the Package Explorer view, and as with most things in Eclipse can be accomplished in multiple ways. It is left up to the reader to decided which works best for their workflow and happily accept more documentation on different ways to achieve the same result.
 
-Step 1. Right click on your Maven Project
+The screenshots documented below are from the Eclipse IDE for Java Developers packaged solution of Eclipse Luna SR2 (4.4.2). The "installed" IDE used for capturing the screenshots contains some extra plug-ins(PMD, GitHub, etc.) that are not included in the packaged solution, so your IDE might have different features. These plug-ins are not necessary to create Maven run configurations and whose inclusion in the screenshots can be safely ignored for our purposes. 
+
+## Step 1. Right click on your Maven Project
 
 ![exporting-a-jar-file-for-release-0](https://cloud.githubusercontent.com/assets/4303638/8214140/281438cc-14f5-11e5-8469-2cc229fd78f9.png)
 
-Step 2. Select "Maven Build" and create a new one. 
+## Step 2. Select "Maven Build" and create a new one. 
 
 ![exporting-a-jar-file-for-release-1](https://cloud.githubusercontent.com/assets/4303638/8214153/442e8fe4-14f5-11e5-85c0-58dc219c250d.png)
 
-Step 3. Use the screenshot to create a run configuration for the package phase.
+## Step 3. Use the screenshot to create a run configuration for the package phase.
 
 ![exporting-a-jar-file-for-release-2](https://cloud.githubusercontent.com/assets/4303638/8214168/5683364a-14f5-11e5-96f0-61db8f7f99bf.png)
 

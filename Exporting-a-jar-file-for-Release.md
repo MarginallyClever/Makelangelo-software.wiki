@@ -10,16 +10,15 @@ A Maven run configuration for the "package" goal is necessary for taking the com
 
 Step 1. Right click on your Maven Project
 
-**need screenshots.**
+![exporting-a-jar-file-for-release-0](https://cloud.githubusercontent.com/assets/4303638/8214140/281438cc-14f5-11e5-8469-2cc229fd78f9.png)
 
 Step 2. Select "Maven Build" and create a new one. 
 
-**need screenshots.**
+![exporting-a-jar-file-for-release-1](https://cloud.githubusercontent.com/assets/4303638/8214153/442e8fe4-14f5-11e5-85c0-58dc219c250d.png)
 
 Step 3. Use the screenshot to create a run configuration for the package phase.
 
-**need screenshots.**
-
+![exporting-a-jar-file-for-release-2](https://cloud.githubusercontent.com/assets/4303638/8214168/5683364a-14f5-11e5-96f0-61db8f7f99bf.png)
 
 The console view in Eclipse will display the output from running your Maven run configuration. This will detail where to find jars. The runnable jar is Makelangelo-{version.name}-jar-with-dependencies.jar NOT Makelangelo-{version.name}.jar 
 

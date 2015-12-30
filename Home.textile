@@ -8,7 +8,7 @@ _How to get started hacking on the Makelangelo project_
 
 h3. Technical Requirements for Makelangelo Java Application 
 
-* "Java Development Kit [version 7+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* "Java Development Kit [version 8+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 h4. IDE and build tools notes
 

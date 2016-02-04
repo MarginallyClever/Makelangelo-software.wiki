@@ -45,7 +45,7 @@ h4. IDE Specific Steps
 
 h5. Eclipse 
 
-# Start Eclipse, then choose File > Import >  Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
+# Start Eclipse, then choose File > Import > Maven > Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
 # Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
 # Select Right click on Makelangelo > Run As > Java Application.
 

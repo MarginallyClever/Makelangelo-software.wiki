@@ -70,7 +70,7 @@ Don't forget to check our "issues list":https://github.com/MarginallyClever/Make
 
 h2. Help
 
-Please visit "Makelangelo support forums":https://www.marginallyclever.com/forum/viewforum.php?f=22
+Please visit "Makelangelo support forums":https://www.marginallyclever.com/forums
 
 h3. Thanks
 

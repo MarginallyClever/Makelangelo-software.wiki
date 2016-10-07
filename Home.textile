@@ -1,8 +1,8 @@
-h1. Everybody not a developer
+h1. Everybody not a developer or tester
 
 Please visit "https://www.marginallyclever.com/product-category/buy-a-robot/":https://www.marginallyclever.com/ and choose your version of Makelangelo for more information.
 
-h1. Developers
+h1. Developers & Testers
 
 _How to get started hacking on the Makelangelo project_
 

@@ -1,9 +1,12 @@
 h3. Get the (free) tools we use
 
-* "Java Development Kit [version 8+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
-* "Eclipse IDE for Java Developers [Indigo and up, 3.7+]":https://www.eclipse.org/downloads/
-* "Apache Maven [version 2.2.1+, 3.3.3 recommended]":http://maven.apache.org/download.cgi
-* "Git":https://git-scm.com/downloads
+"Java Development Kit [version 8+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+"Eclipse IDE for Java Developers [Indigo and up, 3.7+]":https://www.eclipse.org/downloads/
+
+"Apache Maven [version 2.2.1+, 3.3.3 recommended]":http://maven.apache.org/download.cgi
+
+"Git":https://git-scm.com/downloads
 
 (Some people have also used "IntelliJ IDEA":https://www.jetbrains.com/idea/download/ instead of Eclipse)
 

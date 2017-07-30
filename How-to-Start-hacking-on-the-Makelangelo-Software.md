@@ -1,14 +1,11 @@
 h3. Get the (free) tools we use
 
-"Java Development Kit [version 8+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* [Java Development Kit [version 8+]](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Eclipse IDE for Java Developers [Indigo and up, 3.7+]](https://www.eclipse.org/downloads/)
+* [Apache Maven [version 2.2.1+, 3.3.3 recommended]](http://maven.apache.org/download.cgi)
+* [Git](https://git-scm.com/downloads)
 
-"Eclipse IDE for Java Developers [Indigo and up, 3.7+]":https://www.eclipse.org/downloads/
-
-"Apache Maven [version 2.2.1+, 3.3.3 recommended]":http://maven.apache.org/download.cgi
-
-"Git":https://git-scm.com/downloads
-
-(Some people have also used "IntelliJ IDEA":https://www.jetbrains.com/idea/download/ instead of Eclipse)
+Some people have also used [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) instead of Eclipse.
 
 h3. Quick start
 
@@ -47,13 +44,13 @@ When you are not running the app you can make changes to the code and then press
 
 h4. Exporting a jar file
 
-You shouldn't need to do this, but here:  "See Instructions for exporting a jar file for release.":https://github.com/MarginallyClever/Makelangelo/wiki/Exporting-a-jar-file-for-Release
+You shouldn't need to do this, but here:  [See Instructions for exporting a jar file for release.](https://github.com/MarginallyClever/Makelangelo/wiki/Exporting-a-jar-file-for-Release)
 
 h5. Further reading for exporting a jar in Maven
-* "http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/":http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/
+[http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/](http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/)
 
 h3. Contributing
 
-When you are ready to share you changes, send us a "pull request.":https://help.github.com/articles/creating-a-pull-request/  
+When you are ready to share you changes, send us a [pull request.](https://help.github.com/articles/creating-a-pull-request/)
 
 Don't forget to check our "issues list":https://github.com/MarginallyClever/Makelangelo/issues to see the roadmap and our list of current challenges.

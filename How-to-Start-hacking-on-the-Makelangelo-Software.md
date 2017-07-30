@@ -1,4 +1,4 @@
-h3. Get the (free) tools we use
+### Get the (free) tools we use
 
 * [Java Development Kit [version 8+]](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Eclipse IDE for Java Developers [Indigo and up, 3.7+]](https://www.eclipse.org/downloads/)
@@ -7,7 +7,7 @@ h3. Get the (free) tools we use
 
 Some people have also used [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) instead of Eclipse.
 
-h3. Quick start
+### Quick start
 
 @git clone https://github.com/MarginallyClever/Makelangelo.git --branch dev ~/Makelangelo@
 the above snippet is all one command, GitHub/textile formatting is splitting it onto two lines.
@@ -16,9 +16,9 @@ the above snippet is all one command, GitHub/textile formatting is splitting it 
 
 The previous command line snippets will clone the latest code to your home directory and then run the bootstrap script that sets up the rest of the project (downloads an Apache Maven wrapper, downloads project dependencies and installs the project into your local Maven repository).
 
-h4. IDE Specific Steps
+### IDE Specific Steps
 
-h5. Eclipse 
+#### Eclipse 
 
 # Start Eclipse, then choose File > Import > Maven > Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
 # Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
@@ -26,13 +26,13 @@ h5. Eclipse
 
 Makelangelo should run!  Make changes to the code and run again to see the effect.
 
-h5. IntelliJ
+#### IntelliJ
 
 Instructions for IntelliJ have not yet been written.
 
-h2. Now we're ready to run!
+## Now we're ready to run!
 
-h4. Run
+### Run
 
 Click the green bug or Run > Debug from the menus at the top.
 
@@ -42,14 +42,14 @@ The app should begin.
 
 When you are not running the app you can make changes to the code and then press debug to see the effect of your new work.  Sometimes you can make changes while the program is running!
 
-h4. Exporting a jar file
+### Exporting a jar file
 
 You shouldn't need to do this, but here:  [See Instructions for exporting a jar file for release.](https://github.com/MarginallyClever/Makelangelo/wiki/Exporting-a-jar-file-for-Release)
 
-h5. Further reading for exporting a jar in Maven
+#### Further reading for exporting a jar in Maven
 [http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/](http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/)
 
-h3. Contributing
+## Contributing
 
 When you are ready to share you changes, send us a [pull request.](https://help.github.com/articles/creating-a-pull-request/)
 

@@ -4,7 +4,7 @@ Please visit "Marginally Clever Robots":https://www.marginallyclever.com/product
 
 h1. Developers & Testers
 
-_How to get started hacking on the Makelangelo project_
+"How to get started hacking on the Makelangelo project:How-to-Start-hacking-on-the-Makelangelo-Software
 
 h2. Help
 

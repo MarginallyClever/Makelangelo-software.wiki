@@ -20,9 +20,9 @@ The previous command line snippets will clone the latest code to your home direc
 
 #### Eclipse 
 
-# Start Eclipse, then choose File > Import > Maven > Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
-# Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
-# Select Right click on Makelangelo > Run As > Java Application.
+* Start Eclipse, then choose File > Import > Maven > Existing Maven Projects > Select root directory > Browse > _find where you cloned github/Makelangelo_ > Ok > _uncheck "Copy projects into workspace_ > Finish
+* Choose Package Explorer > Right click on Makelangelo > Maven > Update project.  Wait while it downloads and configures dependencies
+* Select Right click on Makelangelo > Run As > Java Application.
 
 Makelangelo should run!  Make changes to the code and run again to see the effect.
 

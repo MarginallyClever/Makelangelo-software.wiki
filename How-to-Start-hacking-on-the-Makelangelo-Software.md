@@ -4,6 +4,7 @@
 * [Eclipse IDE for Java Developers [Indigo and up, 3.7+]](https://www.eclipse.org/downloads/)
 * [Apache Maven [version 2.2.1+, 3.3.3 recommended]](http://maven.apache.org/download.cgi)
 * [Git](https://git-scm.com/downloads)
+* [Kabeja](http://kabeja.sourceforge.net/docs/user/install.html)
 
 Some people have also used [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) instead of Eclipse.
 

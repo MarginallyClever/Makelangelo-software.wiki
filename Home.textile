@@ -1,15 +1,8 @@
-h1. Everybody not a developer or tester
-
-Please visit "Marginally Clever Robots":https://www.marginallyclever.com/product-category/buy-a-robot/ and choose your version of Makelangelo for more information.
-
 h1. Developers & Testers
 
-"How to get started hacking on the Makelangelo project":How-to-Start-hacking-on-the-Makelangelo-Software
+Please visit the "Getting Started":Getting-Started page to set up the project.
+Please visit the "Issues" tab for a list of things that would like attention.
 
 h2. Help
 
-Please visit "Makelangelo support forums":https://www.marginallyclever.com/forums
-
-h3. Thanks
-
-Thank you to Chris Mills for contributing these instructions.
+Please visit "Makelangelo support forums":https://www.marginallyclever.com/forums for further help, discussions about hardware improvements, and more.

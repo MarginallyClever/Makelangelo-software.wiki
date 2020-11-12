@@ -21,10 +21,15 @@ h1. Eclipse IDE
 * Do NOT import project.  Close the wizard.
 * Eclipse > File > Import > Maven > Existing Maven Projects > (locate robot overlord folder in your local github folder)
 
-You should be mostly error message free now.
+You should be error free now.
 * select Makelangelo-software > Debug As > Java Application
 * select com.marginallyclever.makelangelo.Makelangelo as main class.
 * wait while Eclipse builds the workspace
+
+At this point you may see an error that the kabeja-0.4 library is missing.
+on linux/osx, copy kabeja*.jar from ./java/local-maven-repo to ~/.m2/repository/org
+on windows, copy kabeja*.jar from ./java/local-maven-repo to c:/users/[your name]/.m2/repository/org
+Run again.
 
 Application should now launch.
 

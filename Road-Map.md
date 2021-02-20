@@ -6,4 +6,4 @@ https://www.marginallyclever.com/learn/forum/topic/makelangelo-firmware-developm
 
 ![network model](https://i.imgur.com/RLlgkvR.jpg)
 
-![art pipeline](https://i.imgur.com/1qXXR1z.jpg)
+![art pipeline](https://i.imgur.com/KAwNxwh.jpg)

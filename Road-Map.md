@@ -4,4 +4,4 @@ At the risk of being circular, here's the forum where we discuss the current sta
 
 https://www.marginallyclever.com/learn/forum/topic/makelangelo-firmware-development-talk/
 
-![](https://imgur.com/a/MGk86ww)
+![image](https://i.imgur.com/RLlgkvR.jpg)

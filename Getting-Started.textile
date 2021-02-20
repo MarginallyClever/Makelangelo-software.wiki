@@ -1,6 +1,6 @@
 h1. Help
 
-Please visit "the marginallyclever.com support forums":https://www.marginallyclever.com/forums/ or post an issue ticket to this repository.
+Please visit "the marginallyclever.com support forums":http://discord.gg/QtvHqAv8yp or post an issue ticket to this repository.
 
 h1. Install JDK
 

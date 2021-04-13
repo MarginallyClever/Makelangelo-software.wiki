@@ -10,3 +10,7 @@ Please visit "How to translate the software":https://www.marginallyclever.com/20
 h1. Help
 
 Please visit "Makelangelo support forums":https://www.marginallyclever.com/forums for further help, discussions about hardware improvements, and more.
+
+h1. GCode
+
+For a list of supported gcode, please see "Makelangelo firmware wiki for gcode":https://github.com/MarginallyClever/Makelangelo-firmware/wiki/gcode-description

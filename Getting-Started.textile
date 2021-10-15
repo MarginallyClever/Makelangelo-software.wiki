@@ -4,7 +4,7 @@ There are some one-time steps to get setup.  After that it is two clicks to refr
 
 h2. One time actions
 
-You'll need the JDK, Eclipse, Github Desktop, and the project files.
+You'll need the JDK, Github Desktop, Eclipse, and the project files.
 
 h3. Install JDK
 

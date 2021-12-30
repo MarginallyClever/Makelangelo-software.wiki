@@ -9,7 +9,13 @@ Please visit "How to translate the software":https://www.marginallyclever.com/20
 
 h1. Help
 
-Please visit "Makelangelo support forums":https://www.marginallyclever.com/forums for further help, discussions about hardware improvements, and more.
+h2. Javadoc
+
+The API documentation can be genereated by opening a command line, navigating to the root folder of the project, and running *.\mvnw javadoc:javadoc*.  The javadoc files will be created in _.\target\site\apidocs\_
+
+h2. live chat
+
+Please visit "our Discord channel":https://discord.gg/QtvHqAv8yp for further help, discussions about hardware improvements, and more.
 
 h1. GCode
 

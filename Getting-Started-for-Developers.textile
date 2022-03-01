@@ -53,14 +53,22 @@ h4. Eclipse IDE
 * Select *com.marginallyclever.makelangelo.Makelangelo* as main class.
 * wait while Eclipse builds the workspace
 
-h4. kabeja library
+h4. After IDE install
+
+When launching the application, set the environment variable `DEV` to `true` in order to get the application log on stdout.
 
 At this point you may see an error that the kabeja-0.4 library is missing.
 on linux/osx, copy kabeja*.jar from ./java/local-maven-repo to ~/.m2/repository/org
 on windows, copy kabeja*.jar from ./java/local-maven-repo to c:/users/[your name]/.m2/repository/org
 Run again.
 
-Application should now launch.
+h4. Building from console with Maven
+
+* Open a terminal emulator (`cmd` on Windows, `Terminal` on macOS or GNU/Linux) in the extracted folder.
+* Build the application with `mvnw` (the first time, it downloads a lot of files):
+  * <pre><code>./mvnw clean install -DskipTests</code></pre> on macOS or GNU/Linux
+  * <pre><code>mvnw.cmd clean install -DskipTests</code></pre> on Windows
+  * run <pre><code>java -jar target/Makelangelo*-with-dependencies.jar</code></pre> to launch the application.  Note that it may fail if your computer is _headless_ - if it has no graphics environment to draw the user interface.
 
 h2. Repeating actions
 

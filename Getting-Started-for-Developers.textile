@@ -58,7 +58,7 @@ h4. After IDE install
 When launching the application, set the environment variable `DEV` to `true` in order to get the application log on stdout.
 
 At this point you may see an error that the kabeja-0.4 library is missing.
-on linux/osx, copy kabeja*.jar from ./java/local-maven-repo to ~/.m2/repository/org
+on linux/osx, copy kabeja folder from ./java/local-maven-repo to ~/.m2/repository/org
 on windows, copy kabeja*.jar from ./java/local-maven-repo to c:/users/[your name]/.m2/repository/org
 Run again.
 

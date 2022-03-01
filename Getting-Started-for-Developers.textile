@@ -33,7 +33,7 @@ h3. Install an IDE
 
 An _Integrated Developer Environment_ is the tool for assisted code writing, compiling Java apps, and running tests.  Our favorite flavors are IntelliJ and Eclipse.
 
-h3. IntelliJ IDE
+h4. IntelliJ IDE
 
 * "Download IntelliJ IDE":https://www.jetbrains.com/idea/download/
 * Install and run IntelliJ

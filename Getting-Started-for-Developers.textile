@@ -66,8 +66,8 @@ h4. Building from console with Maven
 
 * Open a terminal emulator (`cmd` on Windows, `Terminal` on macOS or GNU/Linux) in the extracted folder.
 * Build the application with `mvnw` (the first time, it downloads a lot of files):
-  * <pre><code>./mvnw clean install -DskipTests</code></pre> on macOS or GNU/Linux
-  * <pre><code>mvnw.cmd clean install -DskipTests</code></pre> on Windows
+  * on macOS or GNU/Linux: <pre><code>./mvnw clean install -DskipTests</code></pre> 
+  * on Windows: <pre><code>mvnw.cmd clean install -DskipTests</code></pre> 
   * run <pre><code>java -jar target/Makelangelo*-with-dependencies.jar</code></pre> to launch the application.  Note that it may fail if your computer is _headless_ - if it has no graphics environment to draw the user interface.
 
 h2. Repeating actions

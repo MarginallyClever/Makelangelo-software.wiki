@@ -1,0 +1,75 @@
+We really appreciate you taking the time to help make this better, faster, and smoother for everyone.  Thank you!
+This document is to guide you through the process of setting up the code repository on your local machine and running your first test.
+We strongly recommend that you read the "CONTRIBUTING":https://github.com/MarginallyClever/Makelangelo-software/blob/master/CONTRIBUTING.md tips. too.
+
+There are some "One time actions" to get setup and "Repeating actions" after that to refresh the project and run the very latest edition.
+
+h2. One time actions
+
+You'll need the JDK, Github Desktop, the project files, and an IDE.
+
+h3. Install JDK
+
+This app requires the "Open Java Development Kit (OpenJDK)":https://jdk.java.net/ .  The latest version is the "ready to use" edition.
+
+- "Windows instructions":https://stackoverflow.com/a/52531093 _untested_
+- "Linux instructions":https://linuxize.com/post/install-java-on-ubuntu-18-04/ _untested_
+- macOS: Unarchive the OpenJDK tar, and place the resulting folder (i.e. jdk-17.jdk) into your `/Library/Java/JavaVirtualMachines/` folder.
+
+h3. Install Github desktop
+
+_This step is optional and highly recommended._
+
+* "Download and install Github desktop":https://desktop.github.com/
+
+h3. Install Makelangelo Software source code.
+
+* Go to "the github repository":https://github.com/MarginallyClever/Makelangelo-software/
+* Click "Open with Github Desktop":https://imgur.com/a/II78pVm and download the project to your PC OR
+* Download the "zip file":https://github.com/MarginallyClever/Makelangelo-software/archive/refs/heads/master.zip and extract it.
+* Note the destination folder for later.
+
+h3. Install an IDE
+
+An _Integrated Developer Environment_ is the tool for assisted code writing, compiling Java apps, and running tests.  Our favorite flavors are IntelliJ and Eclipse.
+
+h3. IntelliJ IDE
+
+* "Download IntelliJ IDE":https://www.jetbrains.com/idea/download/
+* Install and run IntelliJ
+* Select *File > Open...* and locate the _destination folder_ for Makelangelo Software.
+* Select *Maven project*
+* Use the _Project_ tab to locate *makelangelo-software > src/main/java/com.marginallyclever.makelangelo*.
+* Right click on the _Makelangelo_ class and choose *Debug Makelangelo.main()*
+* wait while IntelliJ builds the workspace
+
+h4. Eclipse IDE
+
+* "Download Eclipse IDE":https://www.eclipse.org/ide/
+* Install and run Eclipse
+* Select *File > Import > Maven > Existing Maven Projects > (locate the project folder)*
+* Right click on the project name in the Package Explorer and choose *Maven > Update Project...*
+* Select *Makelangelo-software > Debug As > Java Application*
+* Select *com.marginallyclever.makelangelo.Makelangelo* as main class.
+* wait while Eclipse builds the workspace
+
+h4. kabeja library
+
+At this point you may see an error that the kabeja-0.4 library is missing.
+on linux/osx, copy kabeja*.jar from ./java/local-maven-repo to ~/.m2/repository/org
+on windows, copy kabeja*.jar from ./java/local-maven-repo to c:/users/[your name]/.m2/repository/org
+Run again.
+
+Application should now launch.
+
+h2. Repeating actions
+
+* To get the latest version of the software, run Github desktop and choose "Pull Origin".
+* Eclipse will automatically rebuild everything.  All you have to do is click Run (the icon looks like a green ladybug)
+
+h1. More
+
+If you have any friction with this process, please visit "the marginallyclever.com support forums":http://discord.gg/QtvHqAv8yp 
+or post an issue ticket to this repository.
+
+Thank you to Chris Mills for contributing the original version of these instructions.

@@ -14,7 +14,7 @@ This app requires the "Open Java Development Kit (OpenJDK)":https://jdk.java.net
 
 - "Windows instructions":https://stackoverflow.com/a/52531093 _untested_
 - "Linux instructions":https://linuxize.com/post/install-java-on-ubuntu-18-04/ _untested_
-- macOS: Unarchive the OpenJDK tar, and place the resulting folder (i.e. jdk-17.jdk) into your `/Library/Java/JavaVirtualMachines/` folder.
+- macOS: Unarchive the OpenJDK tar, and place the resulting folder (i.e. jdk-17.jdk) into your `/Library/Java/JavaVirtualMachines/` folder.  If you are using IntelliJ IDE you can skip this step.
 
 h3. Install Github desktop
 

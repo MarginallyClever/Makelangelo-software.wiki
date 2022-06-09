@@ -1,6 +1,6 @@
 h1. Developers & Testers
 
-Please visit the "Getting Started":Getting-Started page to set up the project.
+Please visit the "Getting Started":Getting-Started-for-Developers page to set up the project.
 Please visit the "Issues" tab for a list of things that would like attention.
 
 h1. Translators

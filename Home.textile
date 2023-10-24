@@ -1,6 +1,6 @@
 h1. Users
 
-"User Manual"
+"User Manual":https://github.com/MarginallyClever/Makelangelo-software/wiki/User-Manual
 
 h1. Developers & Testers
 

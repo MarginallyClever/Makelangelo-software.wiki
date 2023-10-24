@@ -1,1 +1,1 @@
-How to change the pen up (travel color)
+How to change the pen up travelling color

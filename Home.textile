@@ -1,3 +1,7 @@
+h1. Users
+
+"User Manual"
+
 h1. Developers & Testers
 
 Please visit the "Getting Started":Getting-Started-for-Developers page to set up the project.
